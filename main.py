@@ -24,8 +24,8 @@ faster with no filler before the call.
 import os
 
 ENTRY = (
-    "Bitcoin closes Dec 11 at $52,350 as the Fed's 25bp hike to 4.25% "
-    "being fully priced in unleashes a short squeeze above $50,000."
+    "Bitcoin closes Dec 11 at $52,350 as the digested Fed 25bp hike to "
+    "4.25% ignites a short squeeze above $50,000."
 )
 
 
